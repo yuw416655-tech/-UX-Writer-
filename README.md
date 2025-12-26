@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🚀 AI-Powered UX Writing Toolkit
+*A bridge between AI intelligence and human-centric copy.*
 
-# Run and deploy your AI Studio app
+## 📌 Project Overview
+This project is a prototype built via **Google AI Studio**, designed to streamline the bilingual UX writing workflow for global products like **Lark**. It leverages the Gemini model to generate context-aware microcopy that balances efficiency and empathy.
 
-This contains everything you need to run your app locally.
+## 🛠️ Tech Stack & Integration
+- **Engine:** Google AI Studio (Gemini Pro)
+- **Environment:** Node.js
+- **Key Modules:** promptX+MVC Architecture (As highlighted in my resume)
 
-View your app in AI Studio: https://ai.studio/apps/drive/1vzaBIml03E0XYQ6Xmz75OmUffgCLOZxB
+## ⚡ Quick Start Guide
 
-## Run Locally
+### Prerequisites
+Ensure you have **Node.js** installed on your local machine.
 
-**Prerequisites:**  Node.js
+### Installation
+1. **Clone & Install:**
+   ```bash
+   npm install
+   Environment Setup: Create a .env.local file and securely add your GEMINI_API_KEY.
 
+Launch:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Bash
+
+npm run dev
+UX Writing Standards Applied
+In this app, every generated response follows the Lark Tone & Voice Guidelines:
+
+Conciseness: Reducing cognitive load.
+
+Action-Oriented: Using clear verbs for CTAs.
+
+Bilingual Harmony: Ensuring English copy feels native, not just translated.
